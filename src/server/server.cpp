@@ -1,3 +1,11 @@
+/*
+ * Mispot
+ * Copyright (C) Nathan Melegari
+ *
+ * Licensed under the GNU AGPLv3.
+ * See the LICENSE file for more information.
+ */
+
 #include "server.hpp"
 
 #include <bits/sockaddr_storage.h>
